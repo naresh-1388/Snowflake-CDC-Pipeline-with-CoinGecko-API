@@ -1,0 +1,1 @@
+# Snowflake-CDC-Pipeline-with-CoinGecko-API
